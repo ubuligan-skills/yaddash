@@ -1,5 +1,7 @@
 # yaddash
 
+![yaddash — agentic optimizer skill](yaddash.jpeg)
+
 Agent skill that audits and optimizes how an AI coding agent works in a repository:
 fewer tokens, tool calls and wall time with the same or better results. Every number
 comes from a measurement — Claude Code session transcripts are parsed by
