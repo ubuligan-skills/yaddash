@@ -1,0 +1,8 @@
+{
+  "name": "yaddash",
+  "version": "1.0.0",
+  "description": "Measure and cut AI coding agent waste (tokens, tool calls, time) without losing correctness",
+  "author": "Javid Salimov",
+  "homepage": "https://reactivite.vercel.app/",
+  "tags": ["agent", "optimization", "tokens", "performance", "audit", "benchmark"]
+}
